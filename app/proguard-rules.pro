@@ -1,0 +1,6 @@
+-keep class com.example.domain.model.** { *; }
+-keep class com.example.data.remote.dto.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep class retrofit2.** { *; }
+-dontwarn okhttp3.**
